@@ -2,12 +2,18 @@
 node_modules/
 package-lock.json
 
-# Leftovers / Old directories
-client/
-server/
-hyperframes/
-studio/
-RAW_CLIPs/
+# Leftovers / Old directories (root-only so .agents/skills/hyperframes/ is never matched)
+/client/
+/server/
+/hyperframes/
+/studio/
+/RAW_CLIPs/
+/raw-clips/
+
+# Auto-linked cross-agent junctions (created by scripts/link-skills.mjs & scripts/new-video.mjs)
+.claude/
+projects/*/.agents
+projects/*/.claude
 
 # HyperFrames Cache & Internal Directories
 .hyperframes/

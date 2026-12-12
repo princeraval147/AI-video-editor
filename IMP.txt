@@ -1,0 +1,18 @@
+=== HOW TO EDIT VIDEOS WITH ANY AI AGENT ===
+
+1. MAKE A NEW VIDEO (from a website URL, clips, or idea):
+   Open this folder in ANY AI agent (Antigravity, Claude Code, Cursor, Copilot)
+   and write a simple prompt:
+   > "Make a video for https://example.com"
+   > "Create a reel using clips inside projects/my-reel/assets/clips"
+
+   The agent will create a new folder in projects/<name>/ automatically
+   so your old videos are NEVER overwritten.
+
+2. EDIT AN EXISTING VIDEO:
+   > "In projects/readyforfile, change the headline color to green"
+
+3. PREVIEW OR RENDER MANUALLY (inside any project folder):
+   cd projects/readyforfile
+   npm run dev      -> Watch & scrub live in browser (http://localhost:3002)
+   npm run render   -> Export final MP4 into renders/

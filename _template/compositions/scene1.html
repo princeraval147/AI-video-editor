@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /></head>
+<body>
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #0F172A;
+      overflow: hidden;
+    }
+    .starter-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px;
+    }
+    .starter-pill {
+      padding: 10px 22px;
+      border-radius: 9999px;
+      background: #EFF6FF;
+      border: 2px solid #BFDBFE;
+      color: #1D4ED8;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 28px;
+    }
+    .starter-title {
+      font-size: 76px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+      color: #0F172A;
+      margin-bottom: 20px;
+    }
+    .starter-sub {
+      font-size: 30px;
+      font-weight: 500;
+      color: #475569;
+      max-width: 780px;
+      line-height: 1.45;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene1" data-width="1080" data-height="1920">
+    <div class="starter-stage">
+      <div class="starter-pill" id="s1-pill">HYPERFRAMES STARTER</div>
+      <h1 class="starter-title" id="s1-title">Ready for your prompt.</h1>
+      <p class="starter-sub" id="s1-sub">Modular scene inside compositions/scene1.html.</p>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s1-pill", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 0.15);
+      tl.fromTo("#s1-title", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.28);
+      tl.fromTo("#s1-sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 0.42);
+      window.__timelines["scene1"] = tl;
+    </script>
+  </div>
+</template>
+</body>
+</html>

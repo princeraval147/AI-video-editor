@@ -1,0 +1,11 @@
+---
+description: HyperFrames Video Project production rules, HyperFrames composition contract, and visual quality checks
+globs:
+alwaysApply: true
+---
+
+Read AGENTS.md and .agents/skills/hyperframes/SKILL.md before editing or creating any video composition.
+
+- Website / Brand Match: Run `npx hyperframes capture <url>` first for site videos, match light/dark theme strictly, embed local `.woff2` fonts via `@font-face` inside `<template><style>`, and use crisp vector SVGs (ZERO OS emojis in UI cards).
+- Modularity & Determinism: Build modular scenes inside `compositions/scene*.html` wrapped in `<template>`, register paused timelines on `window.__timelines`, use `tl.fromTo()`, avoid CSS/GSAP transform conflicts.
+- Mandatory Gate: Run `npm run check` (0 errors, 0 contrast warnings) and visually inspect `npx hyperframes snapshot` frames before running `npm run render`.

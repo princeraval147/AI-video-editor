@@ -1,0 +1,12 @@
+---
+description: HyperFrames Video Studio production rules, multi-project isolation, and anti-AI-slop visual standards
+globs:
+alwaysApply: true
+---
+
+Read AGENTS.md and .agents/skills/hyperframes/SKILL.md before editing or creating any video composition.
+
+- Root Hub Rule: Never overwrite or edit root `index.html`. Always scaffold new videos into `projects/<slug>/` via `npm run new -- <slug>` and work inside that folder.
+- Brand & Website Rule: Always run `npx hyperframes capture <url>` first, match light/dark theme strictly (never force dark neon over light websites), extract local `.woff2` fonts + SVGs, and write `frame.md`.
+- Zero AI-Slop: Never put OS emojis in UI cards, never use generic dark glowing orbs or left-striped cards. Show real interactive user flows (drag-drop, counters, Ctrl+V, scrolling UI captures).
+- Gate Before Render: Always run `npm run check` (0 errors, 0 contrast warnings) and inspect `npx hyperframes snapshot` images visually before running `npm run render`.
