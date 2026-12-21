@@ -10,6 +10,9 @@ package-lock.json
 /RAW_CLIPs/
 /raw-clips/
 
+# Client Projects (keep local & private — do not push client edits to public repo)
+/projects/
+
 # Auto-linked cross-agent junctions (created by scripts/link-skills.mjs & scripts/new-video.mjs)
 .claude/
 projects/*/.agents

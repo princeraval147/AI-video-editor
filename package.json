@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "new": "node scripts/new-video.mjs",
+    "caption": "node scripts/caption-video.mjs",
     "list": "node -e \"console.log(require('fs').readdirSync('projects'))\"",
     "postinstall": "node scripts/link-skills.mjs"
   },
