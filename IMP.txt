@@ -1,18 +1,21 @@
-=== HOW TO EDIT VIDEOS WITH ANY AI AGENT ===
+=== HOW TO EDIT VIDEOS ON YOUR PC ===
 
-1. MAKE A NEW VIDEO (from a website URL, clips, or idea):
+1. ADD SUBTITLES TO ANY VIDEO (NO AI NEEDED — HINDI / ENGLISH / GUJARATI):
+   npm run caption -- "path\to\video.mp4"                     # Auto language
+   npm run caption -- "path\to\video.mp4" --lang english
+   npm run caption -- "path\to\video.mp4" --lang hindi
+   npm run caption -- "path\to\video.mp4" --lang gujarati
+   npm run caption -- "path\to\video.mp4" --srt "subs.srt"    # Use existing SRT/VTT
+
+   Output MP4 saves automatically in projects/<name>/renders/.
+   To edit words after: edit transcript.json -> run "npm run sync" -> "npm run render".
+
+2. MAKE A NEW CUSTOM VIDEO WITH ANY AI AGENT:
    Open this folder in ANY AI agent (Antigravity, Claude Code, Cursor, Copilot)
    and write a simple prompt:
    > "Make a video for https://example.com"
-   > "Create a reel using clips inside projects/my-reel/assets/clips"
 
-   The agent will create a new folder in projects/<name>/ automatically
-   so your old videos are NEVER overwritten.
-
-2. EDIT AN EXISTING VIDEO:
-   > "In projects/readyforfile, change the headline color to green"
-
-3. PREVIEW OR RENDER MANUALLY (inside any project folder):
-   cd projects/readyforfile
-   npm run dev      -> Watch & scrub live in browser (http://localhost:3002)
+3. PREVIEW OR EDIT IN BROWSER (inside any project folder):
+   cd projects/<name>
+   npm run dev      -> Live timeline preview (http://localhost:3002)
    npm run render   -> Export final MP4 into renders/

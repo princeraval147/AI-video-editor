@@ -16,11 +16,33 @@ editing/
 ├── .github/copilot-instructions.md # Master studio rules (VS Code Copilot)
 ├── .claude/skills/ -> .agents/skills/ # Cross-agent HyperFrames skills
 ├── scripts/new-video.mjs           # Generates isolated projects cleanly
+├── scripts/caption-video.mjs       # Zero-AI 1-command multilingual subtitle pipeline
 ├── _template/                      # Clean starter project (light theme + SFX)
+├── _subtitle-template/             # Reusable caption template (bold/pill/clean/light)
 └── projects/                       # Each video lives safely in its own folder
-    ├── readyforfile/               # Light-themed SaaS product launch video
-    └── instagram-reel/             # Vertical viral Instagram Reel archive
 ```
+
+---
+
+## 🎬 Add Subtitles Without AI (English, Hindi & Gujarati)
+
+Run one command on any video file (no LLM or API key needed):
+
+```bash
+# Auto-detect spoken language
+npm run caption -- "path/to/video.mp4"
+
+# Lock English, Hindi, or Gujarati specifically
+npm run caption -- "path/to/video.mp4" --lang english --style bold
+npm run caption -- "path/to/video.mp4" --lang hindi --style bold
+npm run caption -- "path/to/video.mp4" --lang gujarati --style pill
+
+# Import an existing .srt / .vtt file instead of transcribing
+npm run caption -- "path/to/video.mp4" --srt "subtitles.srt" --style light
+```
+
+Both `Noto Sans Devanagari` (Hindi) and `Noto Sans Gujarati` (Gujarati) fonts are bundled offline inside `_subtitle-template/assets/fonts/` alongside `Montserrat` (English). Available `--style` presets: `bold` (default), `pill`, `clean`, `light`.
+Output saves to `projects/<name>/renders/<name>.mp4`. You can edit `transcript.json` inside that folder and run `npm run sync` + `npm run render` anytime.
 
 ---
 
